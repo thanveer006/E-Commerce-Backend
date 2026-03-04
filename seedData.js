@@ -7,7 +7,7 @@ import User from './models/User.js';
 
 dotenv.config();
 
-const MONGO_URI = 'mongodb+srv://thanveerahd06_db_user:rem0Oy9p6WzlaUXf@cluster0.jhym3vu.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0';
+const MONGO_URI = 'process.env.MONGO_URI';
 
 mongoose.connect(MONGO_URI, { dbName: 'ecommerce' })
   .then(async () => {
